@@ -1,0 +1,26 @@
+h1{
+    font-size: 15px;
+    font-family: cursive;
+}
+h2{
+    font-size: 10px;
+    font-family:'Times New Roman', Times, serif
+}
+a{
+    font-size: 10px;
+    font-family: fantasy; 
+}
+p{
+font-size: 10px;
+font-family: cursive;
+}
+img{
+height: 100px;
+width: 100px;
+}
+.devpro{
+    background-color: pink; 
+}
+li{
+    font-size: 10px
+}
