@@ -17,9 +17,11 @@ font-family: cursive;
 img{
 height: 100px;
 width: 100px;
+border-radius: 50px;
 }
 .devpro{
-    background-color: pink; 
+    border:solid 2pt;
+    background-color:bisque;
 }
 li{
     font-size: 10px
