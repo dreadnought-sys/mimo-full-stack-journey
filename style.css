@@ -2,44 +2,52 @@ h1{
     font-size: 15px;
     font-family: cursive;
 }
+
 h2{
     font-size: 15px;
     font-family:'Times New Roman', Times, serif
 }
+
 a{
     font-size: 15px;
     font-family: fantasy; 
 }
+
 #capital-letter{
 background-color: blue;
 }
+
 p{
 font-size: 15px;
 font-family: cursive;
 font-style: italic;
 }
+
 img{
 height: 100px;
 width: 100px;
 border-radius: 0 50px 0 50px;
-
 }
+
 .devpro{
     font-size: 15px;
     border:solid 2pt;
     background-color:bisque;
     margin: 15px 45px 15px 0;
 }
+
 li{
     font-size: 15px;
     text-align:left;
-
 }
+
 button{
     padding: 10px 10px 10px 10px;
     background-color: rgb(255, 0, 230);
 }
+
 .a{
 padding: 20px 20px 20px 20px;
 background-color: gray;
 }
+
