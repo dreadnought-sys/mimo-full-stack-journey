@@ -29,3 +29,32 @@ let isBatteryOff = true;
 let isSwitchOff = false;
 let d = (isBatteryOff || isSwitchOff)
 console.log(d);
+console.log("100"+1);
+if (true) {
+    console.log("Correct,");
+    console.log("Very good!");
+}
+const greet = false;
+if (greet) {
+    console.log("Hello");
+}
+let condition = false;
+if (condition) {
+    console.log("1");
+} else {
+    console.log("2");
+}
+let number = 21;
+if (number === 1) 
+    {console.log("it's 1!");
+} else {
+    console.log("it's not 1!");
+}
+let hour = 22;
+if (hour < 12) {
+    console.log("Good Morning!");
+} else if (hour < 17) {
+    console.log("Good Afternoon!");
+} else if (hour > 21) {
+    console.log("Good Night!");
+}
