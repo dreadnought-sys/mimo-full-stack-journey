@@ -1,12 +1,12 @@
 const name = "Byrnes";
 const title = "Mr."
 console.log(title + name);
-const numberOfFollowers = "55";
+const numberOfFollowers = "5520";
 console.log("followers:" + numberOfFollowers);
-const label = "posts:" + "13";
+const label = "posts:" + "103";
 console.log(label);
 const private = 5;
-const public = 32;
+const public = 323;
 const total = private + public;
 console.log("total public followers:" + total);
 console.log(5+13);
@@ -58,3 +58,13 @@ if (hour < 12) {
 } else if (hour > 21) {
     console.log("Good Night!");
 }
+function greetUser() {
+    document.getElementById("greeting").innerHTML = "Hello!";
+}
+    function show0(btn) {
+    btn.textContent = "0";
+}
+function NukesLaunched(btn) {
+    btn.textContent = "Nukes Launched!";
+}
+greetUser();
