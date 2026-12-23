@@ -1,5 +1,5 @@
-const inputValue = 10 ;
-let milesToKm = false ;
+const inputValue = 1000 ;
+let milesToKm = true ;
 let result = 0 ;
 if (milesToKm) {
     result = inputValue * 1.60934

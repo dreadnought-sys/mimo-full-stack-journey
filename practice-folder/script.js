@@ -68,3 +68,7 @@ function NukesLaunched(btn) {
     btn.textContent = "Nukes Launched!";
 }
 greetUser();
+function publish() {
+    const el = document.querySelector("#prompt");
+    el.innerHTML = "Website Published!";
+}
